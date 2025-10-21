@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+   <div class="form">
+    <form action="" method="get">
+        <header>
+        <h1>Application form for visitors in Canada</h1>
+        <p><strong>Note:</strong>Form is to be completed at least 21 days prior to date</p><br>
+        </header>
+        
+        <fieldset class="fieldset1">
+            <legend>Personal Details</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter name here" name="Name" value="Leo" readonly><br>
+            <label for="address">Address:</label>
+            <input type="text" id="address" placeholder="Enter address here" name="Address" disabled><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter email here" name="Email" autofocus><br>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" placeholder="Enter 10 digit number"  name="Tel"><br>
+            <label for="iq">IQ:</label>
+            <input type="text" id="iq" placeholder="Enter IQ here" name="IQ"><br>
+
+            <div class="gender">
+                <h1>Gender</h1>
+            <input type="radio" id="male" name="recommend">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="recommend">
+            <label for="female">Female</label><br>
+            </div>
+
+            <label for="date">Date of proposed Outing:</label>
+            <input type="date" id="date" placeholder="Enter name here" value="Name" name="Name">
+        </fieldset>
+
+       <fieldset class="fieldset2">
+          <legend>More about applicant</legend>
+          <input type="checkbox" id="tatoo" name="tatoo" value="Tatoo">
+          <label for="tatoo">I have tatoos and piercings.</label><br>
+          <input type="checkbox" id="sister" name="sister" value="sister">
+          <label for="sister">I am 3 siblings.</label><br>
+          <input type="checkbox" id="car" name="car" value="BMW">
+          <label for="car">I have my car.</label><br>
+          <input type="checkbox" id="job" name="job" value="Work">
+          <label for="job">I work full time.</label><br>
+          <input type="checkbox" id="parents" name="parents" value="Parents">
+          <label for="parents">My parents are residents of Georgia.</label><br>
+          <input type="checkbox" id="purpose" name="purpose" value="study">
+          <label for="purpose">I am going to live and study in Canada.</label>
+       </fieldset>
+       
+       <fieldset class="fieldset3">
+        <legend>Political views</legend> 
+        <label for="political">Political persuasion</label>
+        <select id="political" name="">
+            <option>Centrist</option>
+            <option>Left wing</option>
+            <option>Right wing</option>
+            <option selected>Do not want answer</option>
+        </select>
+
+        <label for="education">Political persuasion</label>
+        <select id="education" name="">
+            <option>Primary education</option>
+            <option>Secondary education</option>
+            <option>Vocational school</option>
+            <option >Technical college</option>
+            <option>Bachelor degree</option>
+            <option selected>Master degree</option>
+        </select>
+       </fieldset>
+       
+       <fieldset class="fieldset4">
+       <legend>Essay section</legend>
+       <label>In 50 words or more explain why you want to visit Canada</label><br>
+       <textarea placeholder="Enter text here"></textarea>
+       
+       <div class="references">
+        <label>Please upload contact details for 2 references</label><br>
+        <textarea placeholder="Enter text here"></textarea>
+       </div>
+       
+       <p>Upload police clearance certificate, Bank Statement and Medical Certificates here:</p>
+       <input type="file" id="file">
+       </fieldset>
+
+       <button type="submit">Send your application</button>
+
+    </form>
+   </div> 
+</body>
+</html>

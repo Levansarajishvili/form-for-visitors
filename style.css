@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.form {
+    width: 100%;
+    height: 1400px;
+    background-image: url(./Niagara-Falls.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 22px;
+}
+
+.form form {
+    width: 800px;
+    height: 1270px;
+    background-color: rgba(255, 255, 255, 0.459);
+    margin: auto;
+    color: black;
+    padding: 30px 22px 22px 22px;
+}
+
+.form form header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.form form header p {
+    font-size: 14px;
+    font-weight: 700;
+    /* color: black; */
+    float: left;
+    margin-bottom: 35px;
+}
+
+.form form .fieldset1 {
+    width: 756px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.form form .fieldset1 legend {
+    font-size: 18px;
+}
+
+.form form .fieldset1 label {
+    font-size: 14px;
+}
+
+.form form .fieldset1 input {
+    width: 170px;
+    height: 20px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.form form .fieldset1 .gender {
+    margin: 20px 0 20px 0;
+}
+
+.form form .fieldset1 .gender h1 {
+    font-size: 16px;
+}
+
+.form form .fieldset1 .gender input {
+    width: 20px;
+    height: 12px;
+    border-radius: 4px;
+}
+
+.form form .fieldset1 .gender label {
+    font-size: 14px;
+}
+
+.form form .fieldset2 {
+    width: 756px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.form form .fieldset2 legend {
+    font-size: 18px;
+}
+
+.form form .fieldset2 label {
+    font-size: 14px;
+}
+
+.form form .fieldset2 input {
+    width: 20px;
+    height: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.form form .fieldset3 {
+    width: 756px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.form form .fieldset3 legend {
+    font-size: 18px;
+}
+
+.form form .fieldset3 label {
+    font-size: 14px;
+}
+
+.form form .fieldset3 select {
+   border-radius: 4px;
+}
+
+
+.form form .fieldset4 {
+    width: 756px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.form form .fieldset4 legend {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.form form .fieldset4 label {
+    font-size: 14px;
+    color: black; 
+    padding-bottom: 30px;   
+}
+
+.form form .fieldset4 textarea {
+    width: 280px;
+    height:80px;
+    resize: none;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+.form form .fieldset4 p {
+    font-size: 14px;
+    color: black; 
+    margin-top: 20px;   
+}
+
+.form form .fieldset4 input {
+    width: 200px;
+}
+
+.form form .fieldset4 .references label {
+    font-size: 14px;
+    color: black;  
+}
+
+.form form .fieldset4 .references textarea {
+    width: 280px;
+    height:80px;
+    resize: none; 
+    margin-top: 10px;
+}
+
+.form form button {
+    width: 180px;
+    height: 40px;
+    background-color: rgba(0, 255, 208, 0.597);
+    border: none;
+    border-radius: 20px;
+    color: #333;
+    margin-left: 250px;
+    
+}
+
+.form form button:hover {
+    letter-spacing: 2px;
+    transition: 0.7s;
+    background-color: rgba(0, 132, 255, 0.528);
+}
+
+
